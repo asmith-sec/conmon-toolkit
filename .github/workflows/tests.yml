@@ -1,0 +1,31 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    strategy:
+      matrix:
+        python: ["3.9", "3.12", "3.14"]
+    steps:
+      # Actions are pinned to a commit so a moved tag cannot change what runs here.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Unit tests
+        run: python -m unittest discover -s tests -v
+      - name: Run every tool on the sample data
+        run: |
+          python scan_to_poam.py samples/scan.csv --kev samples/kev.json --ssvc samples/ssvc.csv --exposed samples/exposed_hosts.txt --scan-date 2026-12-28
+          python stig_tracker.py samples/checklist_now.cklb --before samples/checklist_before.cklb
+          python log_review.py samples/auth.log --year 2026
+          python log_review.py samples/security_log.csv
