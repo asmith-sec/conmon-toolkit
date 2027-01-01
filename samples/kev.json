@@ -1,0 +1,103 @@
+{
+  "title": "CISA Catalog of Known Exploited Vulnerabilities",
+  "catalogVersion": "2026.12.31",
+  "note": "Trimmed to the CVEs in scan.csv. Get the full file from cisa.gov/kev.",
+  "vulnerabilities": [
+    {
+      "cveID": "CVE-2017-0143",
+      "vendorProject": "Microsoft",
+      "product": "Windows",
+      "vulnerabilityName": "Microsoft Windows Server Message Block (SMBv1) Remote Code Execution Vulnerability",
+      "dateAdded": "2021-11-03",
+      "dueDate": "2022-05-03"
+    },
+    {
+      "cveID": "CVE-2017-0144",
+      "vendorProject": "Microsoft",
+      "product": "SMBv1",
+      "vulnerabilityName": "Microsoft SMBv1 Remote Code Execution Vulnerability",
+      "dateAdded": "2022-02-10",
+      "dueDate": "2022-08-10"
+    },
+    {
+      "cveID": "CVE-2017-0145",
+      "vendorProject": "Microsoft",
+      "product": "SMBv1",
+      "vulnerabilityName": "Microsoft SMBv1 Remote Code Execution Vulnerability",
+      "dateAdded": "2022-02-10",
+      "dueDate": "2022-08-10"
+    },
+    {
+      "cveID": "CVE-2017-0146",
+      "vendorProject": "Microsoft",
+      "product": "Windows",
+      "vulnerabilityName": "Microsoft Windows SMB Remote Code Execution Vulnerability",
+      "dateAdded": "2022-03-25",
+      "dueDate": "2022-04-15"
+    },
+    {
+      "cveID": "CVE-2017-0147",
+      "vendorProject": "Microsoft",
+      "product": "SMBv1 server",
+      "vulnerabilityName": "Microsoft Windows SMBv1 Information Disclosure Vulnerability",
+      "dateAdded": "2022-05-24",
+      "dueDate": "2022-06-14"
+    },
+    {
+      "cveID": "CVE-2017-0148",
+      "vendorProject": "Microsoft",
+      "product": "SMBv1 server",
+      "vulnerabilityName": "Microsoft SMBv1 Server Remote Code Execution Vulnerability",
+      "dateAdded": "2022-04-06",
+      "dueDate": "2022-04-27"
+    },
+    {
+      "cveID": "CVE-2019-0708",
+      "vendorProject": "Microsoft",
+      "product": "Remote Desktop Services",
+      "vulnerabilityName": "Microsoft Remote Desktop Services Remote Code Execution Vulnerability",
+      "dateAdded": "2021-11-03",
+      "dueDate": "2022-05-03"
+    },
+    {
+      "cveID": "CVE-2021-44228",
+      "vendorProject": "Apache",
+      "product": "Log4j2",
+      "vulnerabilityName": "Apache Log4j2 Remote Code Execution Vulnerability",
+      "dateAdded": "2021-12-10",
+      "dueDate": "2021-12-24"
+    },
+    {
+      "cveID": "CVE-2023-44487",
+      "vendorProject": "IETF",
+      "product": "HTTP/2",
+      "vulnerabilityName": "HTTP/2 Rapid Reset Attack Vulnerability",
+      "dateAdded": "2023-10-10",
+      "dueDate": "2023-10-31"
+    },
+    {
+      "cveID": "CVE-2023-45648",
+      "vendorProject": "Apache",
+      "product": "Tomcat",
+      "vulnerabilityName": "Apache Tomcat Improper Input Validation Vulnerability",
+      "dateAdded": "2026-12-16",
+      "dueDate": "2026-12-19"
+    },
+    {
+      "cveID": "CVE-2024-38106",
+      "vendorProject": "Microsoft",
+      "product": "Windows",
+      "vulnerabilityName": "Microsoft Windows Kernel Privilege Escalation Vulnerability",
+      "dateAdded": "2024-08-13",
+      "dueDate": "2024-09-03"
+    },
+    {
+      "cveID": "CVE-2024-38193",
+      "vendorProject": "Microsoft",
+      "product": "Windows",
+      "vulnerabilityName": "Microsoft Windows Ancillary Function Driver for WinSock Privilege Escalation Vulnerability",
+      "dateAdded": "2024-08-13",
+      "dueDate": "2024-09-03"
+    }
+  ]
+}

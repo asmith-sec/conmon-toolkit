@@ -1,0 +1,688 @@
+{
+ "title": "Sample checklist (40 of 277 rules, made-up results)",
+ "active": false,
+ "mode": 2,
+ "has_path": false,
+ "target_data": {
+  "target_type": "Computing",
+  "host_name": "WIN22-LAB01",
+  "ip_address": "192.0.2.22",
+  "mac_address": "",
+  "fqdn": "",
+  "comments": "",
+  "role": "Member Server"
+ },
+ "stigs": [
+  {
+   "stig_name": "Microsoft Windows Server 2022 Security Technical Implementation Guide",
+   "display_name": "Microsoft Windows Server 2022",
+   "stig_id": "MS_Windows_Server_2022_STIG",
+   "release_info": "Release: 11 Benchmark Date: 30 Sep 2026",
+   "version": "2",
+   "size": 40,
+   "rules": [
+    {
+     "group_id": "V-254240",
+     "rule_id": "SV-254240r1210253_rule",
+     "rule_version": "WN22-00-000030",
+     "severity": "high",
+     "group_title": "SRG-OS-000480-GPOS-00227",
+     "rule_title": "Windows Server 2022 administrative accounts must not be used with applications that access the internet, such as web browsers, or with potential internet sources, such as email.",
+     "fix_text": "Establish a policy, at minimum, to prohibit administrative accounts from using applications that access public-facing networks or the internet, such as web browsers, or applications with potential internet sources, such as email. Ensure the policy is enforced by technical means, such as allow listing via AppLocker or SRPs. Document any exceptions to technical enforcement with the ISSO.",
+     "ccis": [
+      "CCI-000366",
+      "CCI-001312"
+     ],
+     "status": "not_a_finding",
+     "overrides": {},
+     "finding_details": "Checked by interview and setting.",
+     "comments": ""
+    },
+    {
+     "group_id": "V-254250",
+     "rule_id": "SV-254250r1137691_rule",
+     "rule_version": "WN22-00-000130",
+     "severity": "high",
+     "group_title": "SRG-OS-000080-GPOS-00048",
+     "rule_title": "Windows Server 2022 local volumes must use a format that supports NTFS attributes.",
+     "fix_text": "Format volumes to use NTFS, ReFS, or CSVFS.",
+     "ccis": [
+      "CCI-000213"
+     ],
+     "status": "not_a_finding",
+     "overrides": {},
+     "finding_details": "Checked by interview and setting.",
+     "comments": ""
+    },
+    {
+     "group_id": "V-254262",
+     "rule_id": "SV-254262r1210265_rule",
+     "rule_version": "WN22-00-000250",
+     "severity": "high",
+     "group_title": "SRG-OS-000185-GPOS-00079",
+     "rule_title": "Windows Server 2022 systems requiring data-at-rest protections must employ cryptographic mechanisms to prevent unauthorized disclosure and modification of the information at rest.",
+     "fix_text": "Configure systems that require data-at-rest protections to employ encryption to protect the confidentiality and integrity of all persistent user-generated data and operating system-specific configuration data. The encryption method implemented must use FIPS-compliant algorithms.",
+     "ccis": [
+      "CCI-001199",
+      "CCI-002475",
+      "CCI-002476"
+     ],
+     "status": "not_applicable",
+     "overrides": {},
+     "finding_details": "",
+     "comments": "No data-at-rest requirement in this lab."
+    },
+    {
+     "group_id": "V-254293",
+     "rule_id": "SV-254293r1051095_rule",
+     "rule_version": "WN22-AC-000090",
+     "severity": "high",
+     "group_title": "SRG-OS-000073-GPOS-00041",
+     "rule_title": "Windows Server 2022 reversible password encryption must be disabled.",
+     "fix_text": "Configure the policy value for Computer Configuration >> Windows Settings >> Security Settings >> Account Policies >> Password Policy >> Store passwords using reversible encryption to \"Disabled\".",
+     "ccis": [
+      "CCI-004062",
+      "CCI-000196"
+     ],
+     "status": "open",
+     "overrides": {},
+     "finding_details": "Registry value not set.",
+     "comments": ""
+    },
+    {
+     "group_id": "V-254352",
+     "rule_id": "SV-254352r958804_rule",
+     "rule_version": "WN22-CC-000210",
+     "severity": "high",
+     "group_title": "SRG-OS-000368-GPOS-00154",
+     "rule_title": "Windows Server 2022 Autoplay must be turned off for nonvolume devices.",
+     "fix_text": "Configure the policy value for Computer Configuration >> Administrative Templates >> Windows Components >> AutoPlay Policies >> Disallow Autoplay for nonvolume devices to \"Enabled\".",
+     "ccis": [
+      "CCI-001764"
+     ],
+     "status": "open",
+     "overrides": {},
+     "finding_details": "Registry value not set.",
+     "comments": ""
+    },
+    {
+     "group_id": "V-254353",
+     "rule_id": "SV-254353r958804_rule",
+     "rule_version": "WN22-CC-000220",
+     "severity": "high",
+     "group_title": "SRG-OS-000368-GPOS-00154",
+     "rule_title": "Windows Server 2022 default AutoRun behavior must be configured to prevent AutoRun commands.",
+     "fix_text": "Configure the policy value for Computer Configuration >> Administrative Templates >> Windows Components >> AutoPlay Policies >> Set the default behavior for AutoRun to \"Enabled\" with \"Do not execute any autorun commands\" selected.",
+     "ccis": [
+      "CCI-001764"
+     ],
+     "status": "open",
+     "overrides": {},
+     "finding_details": "Registry value not set.",
+     "comments": ""
+    },
+    {
+     "group_id": "V-254354",
+     "rule_id": "SV-254354r958804_rule",
+     "rule_version": "WN22-CC-000230",
+     "severity": "high",
+     "group_title": "SRG-OS-000368-GPOS-00154",
+     "rule_title": "Windows Server 2022 AutoPlay must be disabled for all drives.",
+     "fix_text": "Configure the policy value for Computer Configuration >> Administrative Templates >> Windows Components >> AutoPlay Policies >> Turn off AutoPlay to \"Enabled\" with \"All Drives\" selected.",
+     "ccis": [
+      "CCI-001764"
+     ],
+     "status": "open",
+     "overrides": {},
+     "finding_details": "Registry value not set.",
+     "comments": ""
+    },
+    {
+     "group_id": "V-254374",
+     "rule_id": "SV-254374r1051099_rule",
+     "rule_version": "WN22-CC-000430",
+     "severity": "high",
+     "group_title": "SRG-OS-000362-GPOS-00149",
+     "rule_title": "Windows Server 2022 must disable the Windows Installer Always install with elevated privileges option.",
+     "fix_text": "Configure the policy value for Computer Configuration >> Administrative Templates >> Windows Components >> Windows Installer >> Always install with elevated privileges to \"Disabled\".",
+     "ccis": [
+      "CCI-003980",
+      "CCI-001812"
+     ],
+     "status": "open",
+     "overrides": {},
+     "finding_details": "Registry value not set.",
+     "comments": ""
+    },
+    {
+     "group_id": "V-254378",
+     "rule_id": "SV-254378r958510_rule",
+     "rule_version": "WN22-CC-000470",
+     "severity": "high",
+     "group_title": "SRG-OS-000125-GPOS-00065",
+     "rule_title": "Windows Server 2022 Windows Remote Management (WinRM) client must not use Basic authentication.",
+     "fix_text": "Configure the policy value for Computer Configuration >> Administrative Templates >> Windows Components >> Windows Remote Management (WinRM) >> WinRM Client >> Allow Basic authentication to \"Disabled\".",
+     "ccis": [
+      "CCI-000877"
+     ],
+     "status": "open",
+     "overrides": {},
+     "finding_details": "Registry value not set.",
+     "comments": ""
+    },
+    {
+     "group_id": "V-254381",
+     "rule_id": "SV-254381r958510_rule",
+     "rule_version": "WN22-CC-000500",
+     "severity": "high",
+     "group_title": "SRG-OS-000125-GPOS-00065",
+     "rule_title": "Windows Server 2022 Windows Remote Management (WinRM) service must not use Basic authentication.",
+     "fix_text": "Configure the policy value for Computer Configuration >> Administrative Templates >> Windows Components >> Windows Remote Management (WinRM) >> WinRM Service >> Allow Basic authentication to \"Disabled\".",
+     "ccis": [
+      "CCI-000877"
+     ],
+     "status": "open",
+     "overrides": {},
+     "finding_details": "WinRM service still allows unencrypted traffic.",
+     "comments": ""
+    },
+    {
+     "group_id": "V-254238",
+     "rule_id": "SV-254238r991589_rule",
+     "rule_version": "WN22-00-000010",
+     "severity": "medium",
+     "group_title": "SRG-OS-000480-GPOS-00227",
+     "rule_title": "Windows Server 2022 users with Administrative privileges must have separate accounts for administrative duties and normal operational tasks.",
+     "fix_text": "Ensure each user with administrative privileges has a separate account for user duties and one for privileged duties.",
+     "ccis": [
+      "CCI-000366"
+     ],
+     "status": "not_a_finding",
+     "overrides": {},
+     "finding_details": "Setting matched the STIG value.",
+     "comments": ""
+    },
+    {
+     "group_id": "V-254248",
+     "rule_id": "SV-254248r991589_rule",
+     "rule_version": "WN22-00-000110",
+     "severity": "medium",
+     "group_title": "SRG-OS-000480-GPOS-00227",
+     "rule_title": "Windows Server 2022 must use an antivirus program.",
+     "fix_text": "If no antivirus software is in use, install Microsoft Defender or third-party antivirus. Open \"PowerShell\". Enter \"Install-WindowsFeature -Name Windows-Defender\". For third-party antivirus, install per antivirus instructions and disable Windows Defender. Open \"PowerShell\". Enter \"Uninstall-WindowsFeature -Name Windows-Defender\".",
+     "ccis": [
+      "CCI-000366"
+     ],
+     "status": "not_reviewed",
+     "overrides": {},
+     "finding_details": "",
+     "comments": ""
+    },
+    {
+     "group_id": "V-254259",
+     "rule_id": "SV-254259r958794_rule",
+     "rule_version": "WN22-00-000220",
+     "severity": "medium",
+     "group_title": "SRG-OS-000363-GPOS-00150",
+     "rule_title": "Windows Server 2022 system files must be monitored for unauthorized changes.",
+     "fix_text": "Monitor the system for unauthorized changes to system files (e.g., *.exe, *.bat, *.com, *.cmd, and *.dll) against a baseline on a weekly basis. This can be done with the use of various monitoring tools.",
+     "ccis": [
+      "CCI-001744"
+     ],
+     "status": "open",
+     "overrides": {},
+     "finding_details": "Setting not configured.",
+     "comments": ""
+    },
+    {
+     "group_id": "V-254270",
+     "rule_id": "SV-254270r958480_rule",
+     "rule_version": "WN22-00-000330",
+     "severity": "medium",
+     "group_title": "SRG-OS-000096-GPOS-00050",
+     "rule_title": "Windows Server 2022 must not have the Microsoft FTP service installed unless required by the organization.",
+     "fix_text": "Uninstall the \"FTP Server\" role. Start \"Server Manager\". Select the server with the role. Scroll down to \"ROLES AND FEATURES\" in the right pane. Select \"Remove Roles and Features\" from the drop-down \"TASKS\" list. Select the appropriate server on the \"Server Selection\" page and click \"Next\". Deselect \"FTP Server\" under \"Web Server (IIS)\" on the \"Roles\" page. Click \"Next\" and \"Remove\" as prompted.",
+     "ccis": [
+      "CCI-000382"
+     ],
+     "status": "not_a_finding",
+     "overrides": {},
+     "finding_details": "Setting matched the STIG value.",
+     "comments": ""
+    },
+    {
+     "group_id": "V-254279",
+     "rule_id": "SV-254279r991589_rule",
+     "rule_version": "WN22-00-000420",
+     "severity": "medium",
+     "group_title": "SRG-OS-000480-GPOS-00227",
+     "rule_title": "Windows Server 2022 FTP servers must be configured to prevent anonymous logons.",
+     "fix_text": "Configure the FTP service to prevent anonymous logons. Open \"Internet Information Services (IIS) Manager\". Select the server. Double-click \"FTP Authentication\". Select \"Anonymous Authentication\". Select \"Disabled\" under \"Actions\".",
+     "ccis": [
+      "CCI-000366"
+     ],
+     "status": "not_applicable",
+     "overrides": {},
+     "finding_details": "",
+     "comments": ""
+    },
+    {
+     "group_id": "V-254289",
+     "rule_id": "SV-254289r1260025_rule",
+     "rule_version": "WN22-AC-000050",
+     "severity": "medium",
+     "group_title": "SRG-OS-000076-GPOS-00044",
+     "rule_title": "Windows Server 2022 maximum password age must be configured to 180 days or less.",
+     "fix_text": "Configure the policy value for Computer Configuration >> Windows Settings >> Security Settings >> Account Policies >> Password Policy >> Maximum password age to \"180\" days or less (excluding \"0\", which is unacceptable).",
+     "ccis": [
+      "CCI-004066",
+      "CCI-000199"
+     ],
+     "status": "open",
+     "overrides": {},
+     "finding_details": "Setting not configured.",
+     "comments": ""
+    },
+    {
+     "group_id": "V-254299",
+     "rule_id": "SV-254299r991558_rule",
+     "rule_version": "WN22-AU-000060",
+     "severity": "medium",
+     "group_title": "SRG-OS-000257-GPOS-00098",
+     "rule_title": "Windows Server 2022 Event Viewer must be protected from unauthorized modification and deletion.",
+     "fix_text": "Configure the permissions on the \"Eventvwr.exe\" file to prevent modification by any groups or accounts other than TrustedInstaller. The default permissions listed below satisfy this requirement: TrustedInstaller - Full Control Administrators, SYSTEM, Users, ALL APPLICATION PACKAGES, ALL RESTRICTED APPLICATION PACKAGES - Read & Execute The default location is the \"%SystemRoot%\\System32\" folder.",
+     "ccis": [
+      "CCI-001494",
+      "CCI-001495"
+     ],
+     "status": "not_a_finding",
+     "overrides": {},
+     "finding_details": "Setting matched the STIG value.",
+     "comments": ""
+    },
+    {
+     "group_id": "V-254309",
+     "rule_id": "SV-254309r991552_rule",
+     "rule_version": "WN22-AU-000160",
+     "severity": "medium",
+     "group_title": "SRG-OS-000240-GPOS-00090",
+     "rule_title": "Windows Server 2022 must be configured to audit Logon/Logoff - Account Lockout failures.",
+     "fix_text": "Configure the policy value for Computer Configuration >> Windows Settings >> Security Settings >> Advanced Audit Policy Configuration >> System Audit Policies >> Logon/Logoff >> Audit Account Lockout with \"Failure\" selected.",
+     "ccis": [
+      "CCI-000172",
+      "CCI-001404"
+     ],
+     "status": "not_a_finding",
+     "overrides": {},
+     "finding_details": "Audit setting matched.",
+     "comments": ""
+    },
+    {
+     "group_id": "V-254318",
+     "rule_id": "SV-254318r991583_rule",
+     "rule_version": "WN22-AU-000250",
+     "severity": "medium",
+     "group_title": "SRG-OS-000474-GPOS-00219",
+     "rule_title": "Windows Server 2022 must be configured to audit Object Access - Removable Storage failures.",
+     "fix_text": "Configure the policy value for Computer Configuration >> Windows Settings >> Security Settings >> Advanced Audit Policy Configuration >> System Audit Policies >> Object Access >> Audit Removable Storage with \"Failure\" selected.",
+     "ccis": [
+      "CCI-000172"
+     ],
+     "status": "open",
+     "overrides": {},
+     "finding_details": "Setting not configured.",
+     "comments": ""
+    },
+    {
+     "group_id": "V-254327",
+     "rule_id": "SV-254327r958732_rule",
+     "rule_version": "WN22-AU-000340",
+     "severity": "medium",
+     "group_title": "SRG-OS-000327-GPOS-00127",
+     "rule_title": "Windows Server 2022 must be configured to audit System - Other System Events successes.",
+     "fix_text": "Configure the policy value for Computer Configuration >> Windows Settings >> Security Settings >> Advanced Audit Policy Configuration >> System Audit Policies >> System >> Audit Other System Events with \"Success\" selected.",
+     "ccis": [
+      "CCI-000172",
+      "CCI-002234"
+     ],
+     "status": "not_reviewed",
+     "overrides": {},
+     "finding_details": "",
+     "comments": ""
+    },
+    {
+     "group_id": "V-254340",
+     "rule_id": "SV-254340r991589_rule",
+     "rule_version": "WN22-CC-000080",
+     "severity": "medium",
+     "group_title": "SRG-OS-000480-GPOS-00227",
+     "rule_title": "Windows Server 2022 hardened Universal Naming Convention (UNC) paths must be defined to require mutual authentication and integrity for at least the \\\\*\\SYSVOL and \\\\*\\NETLOGON shares.",
+     "fix_text": "Configure the policy value for Computer Configuration >> Administrative Templates >> Network >> Network Provider >> Hardened UNC Paths\" to \"Enabled\" with at least the following configured in \"Hardened UNC Paths\" (click the \"Show\" button to display): Value Name: \\\\*\\SYSVOL Value: RequireMutualAuthentication=1, RequireIntegrity=1 Value Name: \\\\*\\NETLOGON Value: RequireMutualAuthentication=1, RequireIntegrity=1",
+     "ccis": [
+      "CCI-000366"
+     ],
+     "status": "open",
+     "overrides": {},
+     "finding_details": "Setting not configured.",
+     "comments": ""
+    },
+    {
+     "group_id": "V-254349",
+     "rule_id": "SV-254349r991589_rule",
+     "rule_version": "WN22-CC-000180",
+     "severity": "medium",
+     "group_title": "SRG-OS-000480-GPOS-00227",
+     "rule_title": "Windows Server 2022 users must be prompted to authenticate when the system wakes from sleep (on battery).",
+     "fix_text": "Configure the policy value for Computer Configuration >> Administrative Templates >> System >> Power Management >> Sleep Settings >> Require a password when a computer wakes (on battery) to \"Enabled\".",
+     "ccis": [
+      "CCI-000366"
+     ],
+     "status": "open",
+     "overrides": {},
+     "finding_details": "Setting not configured.",
+     "comments": ""
+    },
+    {
+     "group_id": "V-254364",
+     "rule_id": "SV-254364r991589_rule",
+     "rule_version": "WN22-CC-000330",
+     "severity": "medium",
+     "group_title": "SRG-OS-000480-GPOS-00227",
+     "rule_title": "Windows Server 2022 File Explorer shell protocol must run in protected mode.",
+     "fix_text": "The default behavior is for shell protected mode to be turned on for File Explorer. If this needs to be corrected, configure the policy value for Computer Configuration >> Administrative Templates >> Windows Components >> File Explorer >> Turn off shell protocol protected mode to \"Not Configured\" or \"Disabled\".",
+     "ccis": [
+      "CCI-000366"
+     ],
+     "status": "not_a_finding",
+     "overrides": {},
+     "finding_details": "Setting matched the STIG value.",
+     "comments": ""
+    },
+    {
+     "group_id": "V-254373",
+     "rule_id": "SV-254373r1051098_rule",
+     "rule_version": "WN22-CC-000420",
+     "severity": "medium",
+     "group_title": "SRG-OS-000362-GPOS-00149",
+     "rule_title": "Windows Server 2022 must prevent users from changing installation options.",
+     "fix_text": "Configure the policy value for Computer Configuration >> Administrative Templates >> Windows Components >> Windows Installer >> Allow user control over installs to \"Disabled\".",
+     "ccis": [
+      "CCI-003980",
+      "CCI-001812"
+     ],
+     "status": "open",
+     "overrides": {},
+     "finding_details": "Setting not configured.",
+     "comments": ""
+    },
+    {
+     "group_id": "V-254386",
+     "rule_id": "SV-254386r1051101_rule",
+     "rule_version": "WN22-DC-000020",
+     "severity": "medium",
+     "group_title": "SRG-OS-000112-GPOS-00057",
+     "rule_title": "Windows Server 2022 Kerberos user logon restrictions must be enforced.",
+     "fix_text": "Configure the policy value in the Default Domain Policy for Computer Configuration >> Policies >> Windows Settings >> Security Settings >> Account Policies >> Kerberos Policy >> Enforce user logon restrictions to \"Enabled\".",
+     "ccis": [
+      "CCI-001941",
+      "CCI-001942"
+     ],
+     "status": "not_applicable",
+     "overrides": {},
+     "finding_details": "",
+     "comments": "Member server, not a domain controller."
+    },
+    {
+     "group_id": "V-254402",
+     "rule_id": "SV-254402r958732_rule",
+     "rule_version": "WN22-DC-000180",
+     "severity": "medium",
+     "group_title": "SRG-OS-000327-GPOS-00127",
+     "rule_title": "Windows Server 2022 Active Directory Domain object must be configured with proper audit settings.",
+     "fix_text": "Open \"Active Directory Users and Computers\" (available from various menus or run \"dsa.msc\"). Ensure \"Advanced Features\" is selected in the \"View\" menu. Select the domain being reviewed in the left pane. Right-click the domain name and select \"Properties\". Select the \"Security\" tab. Select \"Advanced\" and then the \"Auditing\" tab. Configure the audit settings for Domain object to include the following: Type - Fail Principal - Everyone Access - Full Control Inherited from - None Applies to - This object only The success types listed below are defaults. Where Special is listed in the summary screen",
+     "ccis": [
+      "CCI-000172",
+      "CCI-002234"
+     ],
+     "status": "not_applicable",
+     "overrides": {},
+     "finding_details": "",
+     "comments": "Member server, not a domain controller."
+    },
+    {
+     "group_id": "V-254412",
+     "rule_id": "SV-254412r958448_rule",
+     "rule_version": "WN22-DC-000280",
+     "severity": "medium",
+     "group_title": "SRG-OS-000066-GPOS-00034",
+     "rule_title": "Windows Server 2022 domain controllers must have a PKI server certificate.",
+     "fix_text": "Obtain a server certificate for the domain controller.",
+     "ccis": [
+      "CCI-000185"
+     ],
+     "status": "not_applicable",
+     "overrides": {},
+     "finding_details": "",
+     "comments": "Member server, not a domain controller."
+    },
+    {
+     "group_id": "V-254423",
+     "rule_id": "SV-254423r1137691_rule",
+     "rule_version": "WN22-DC-000390",
+     "severity": "medium",
+     "group_title": "SRG-OS-000080-GPOS-00048",
+     "rule_title": "Windows Server 2022 Deny log on as a service user right must be configured to include no accounts or groups (blank) on domain controllers.",
+     "fix_text": "Configure the policy value for Computer Configuration >> Windows Settings >> Security Settings >> Local Policies >> User Rights Assignment >> Deny log on as a service to include no entries (blank).",
+     "ccis": [
+      "CCI-000213"
+     ],
+     "status": "not_applicable",
+     "overrides": {},
+     "finding_details": "",
+     "comments": "Member server, not a domain controller."
+    },
+    {
+     "group_id": "V-254433",
+     "rule_id": "SV-254433r1106522_rule",
+     "rule_version": "WN22-MS-000060",
+     "severity": "medium",
+     "group_title": "SRG-OS-000324-GPOS-00125",
+     "rule_title": "Windows Server 2022 must restrict remote calls to the Security Account Manager (SAM) to Administrators on domain-joined member servers and standalone or nondomain-joined systems.",
+     "fix_text": "Navigate to the policy Computer Configuration >> Windows Settings >> Security Settings >> Local Policies >> Security Options >> Network access: Restrict clients allowed to make remote calls to SAM. Select \"Edit Security\" to configure the \"Security descriptor:\". Add \"Administrators\" in \"Group or user names:\" if it is not already listed (this is the default). Select \"Administrators\" in \"Group or user names:\". Select \"Allow\" for \"Remote Access\" in \"Permissions for \"Administrators\". Click \"OK\". The \"Security descriptor:\" must be populated with \"O:BAG:BAD:(A;;RC;;;BA) for the policy to be enforced.",
+     "ccis": [
+      "CCI-002235"
+     ],
+     "status": "not_a_finding",
+     "overrides": {},
+     "finding_details": "Setting matched the STIG value.",
+     "comments": ""
+    },
+    {
+     "group_id": "V-254443",
+     "rule_id": "SV-254443r1256701_rule",
+     "rule_version": "WN22-PK-000020",
+     "severity": "medium",
+     "group_title": "SRG-OS-000066-GPOS-00034",
+     "rule_title": "Windows Server 2022 must have the DoW Interoperability Root Certificate Authority (CA) cross-certificates installed in the Untrusted Certificates Store on unclassified systems.",
+     "fix_text": "Install valid and unexpired DoW Interoperability Root CA cross-certificates on unclassified systems. The list below is not to be treated as exhaustive. The STIG should not be used as a definitive resource for the organizationally approved certificates for the systems. DoD Interoperability Root CA 2 Administrators must run the Federal Bridge Certification Authority (FBCA) Cross-Certificate Removal Tool once as an administrator and once as the current user. The FBCA Cross-Certificate Remover Tool and User Guide are available on Cyber Exchange at https://cyber.mil/pki-pke/tools-configuration-file",
+     "ccis": [
+      "CCI-000185",
+      "CCI-002470"
+     ],
+     "status": "open",
+     "overrides": {},
+     "finding_details": "Setting not configured.",
+     "comments": ""
+    },
+    {
+     "group_id": "V-254453",
+     "rule_id": "SV-254453r971545_rule",
+     "rule_version": "WN22-SO-000090",
+     "severity": "medium",
+     "group_title": "SRG-OS-000379-GPOS-00164",
+     "rule_title": "Windows Server 2022 computer account password must not be prevented from being reset.",
+     "fix_text": "Configure the policy value for Computer Configuration >> Windows Settings >> Security Settings >> Local Policies >> Security Options >> Domain member: Disable machine account password changes to \"Disabled\".",
+     "ccis": [
+      "CCI-001967"
+     ],
+     "status": "not_a_finding",
+     "overrides": {},
+     "finding_details": "",
+     "comments": ""
+    },
+    {
+     "group_id": "V-254463",
+     "rule_id": "SV-254463r958908_rule",
+     "rule_version": "WN22-SO-000190",
+     "severity": "medium",
+     "group_title": "SRG-OS-000423-GPOS-00187",
+     "rule_title": "Windows Server 2022 setting Microsoft network server: Digitally sign communications (always) must be configured to Enabled.",
+     "fix_text": "Configure the policy value for Computer Configuration >> Windows Settings >> Security Settings >> Local Policies >> Security Options >> Microsoft network server: Digitally sign communications (always) to \"Enabled\".",
+     "ccis": [
+      "CCI-002418",
+      "CCI-002421"
+     ],
+     "status": "not_a_finding",
+     "overrides": {},
+     "finding_details": "Setting matched the STIG value.",
+     "comments": ""
+    },
+    {
+     "group_id": "V-254478",
+     "rule_id": "SV-254478r991589_rule",
+     "rule_version": "WN22-SO-000340",
+     "severity": "medium",
+     "group_title": "SRG-OS-000480-GPOS-00227",
+     "rule_title": "Windows Server 2022 session security for NTLM SSP-based servers must be configured to require NTLMv2 session security and 128-bit encryption.",
+     "fix_text": "Configure the policy value for Computer Configuration >> Windows Settings >> Security Settings >> Local Policies >> Security Options >> Network security: Minimum session security for NTLM SSP based (including secure RPC) servers to \"Require NTLMv2 session security\" and \"Require 128-bit encryption\" (all options selected).",
+     "ccis": [
+      "CCI-000366"
+     ],
+     "status": "open",
+     "overrides": {
+      "severity": {
+       "severity": "low",
+       "reason": ""
+      }
+     },
+     "finding_details": "Setting not configured.",
+     "comments": ""
+    },
+    {
+     "group_id": "V-254488",
+     "rule_id": "SV-254488r1051110_rule",
+     "rule_version": "WN22-SO-000440",
+     "severity": "medium",
+     "group_title": "SRG-OS-000373-GPOS-00156",
+     "rule_title": "Windows Server 2022 User Account Control (UAC) must run all administrators in Admin Approval Mode, enabling UAC.",
+     "fix_text": "Configure the policy value for Computer Configuration >> Windows Settings >> Security Settings >> Local Policies >> Security Options >> User Account Control: Run all administrators in Admin Approval Mode to \"Enabled\".",
+     "ccis": [
+      "CCI-002038"
+     ],
+     "status": "open",
+     "overrides": {},
+     "finding_details": "Setting not configured.",
+     "comments": ""
+    },
+    {
+     "group_id": "V-254255",
+     "rule_id": "SV-254255r1137691_rule",
+     "rule_version": "WN22-00-000180",
+     "severity": "low",
+     "group_title": "SRG-OS-000080-GPOS-00048",
+     "rule_title": "Windows Server 2022 nonadministrative accounts or groups must only have print permissions on printer shares.",
+     "fix_text": "Configure the permissions on shared printers to restrict standard users to only have Print permissions.",
+     "ccis": [
+      "CCI-000213"
+     ],
+     "status": "open",
+     "overrides": {},
+     "finding_details": "Setting not configured.",
+     "comments": ""
+    },
+    {
+     "group_id": "V-254281",
+     "rule_id": "SV-254281r1256689_rule",
+     "rule_version": "WN22-00-000440",
+     "severity": "low",
+     "group_title": "SRG-OS-000355-GPOS-00143",
+     "rule_title": "The Windows Server 2022 time service must synchronize with an appropriate DoW time source.",
+     "fix_text": "Configure the system to synchronize time with an appropriate DoW time source. Domain-joined systems use NT5DS to synchronize time from other systems in the domain by default. If the system needs to be configured to an NTP server, configure the system to point to an authorized time server by setting the policy value for Computer Configuration >> Administrative Templates >> System >> Windows Time Service >> Time Providers. Change \"Configure Windows NTP Client\" to \"Enabled\", and configure the \"NtpServer\" field to point to an appropriate DoW time server. The US Naval Observatory operates stratum 1",
+     "ccis": [
+      "CCI-004923",
+      "CCI-001891"
+     ],
+     "status": "open",
+     "overrides": {},
+     "finding_details": "Setting not configured.",
+     "comments": ""
+    },
+    {
+     "group_id": "V-254335",
+     "rule_id": "SV-254335r991589_rule",
+     "rule_version": "WN22-CC-000030",
+     "severity": "low",
+     "group_title": "SRG-OS-000480-GPOS-00227",
+     "rule_title": "Windows Server 2022 Internet Protocol version 6 (IPv6) source routing must be configured to the highest protection level to prevent IP source routing.",
+     "fix_text": "Configure the policy value for Computer Configuration >> Administrative Templates >> MSS (Legacy) >> MSS: (DisableIPSourceRouting IPv6) IP source routing protection level (protects against packet spoofing) to \"Enabled\" with \"Highest protection, source routing is completely disabled\" selected. This policy setting requires the installation of the MSS-Legacy custom templates included with the STIG package. \"MSS-Legacy.admx\" and \"MSS-Legacy.adml\" must be copied to the \\Windows\\PolicyDefinitions and \\Windows\\PolicyDefinitions\\en-US directories respectively.",
+     "ccis": [
+      "CCI-000366"
+     ],
+     "status": "open",
+     "overrides": {},
+     "finding_details": "Setting not configured.",
+     "comments": ""
+    },
+    {
+     "group_id": "V-254336",
+     "rule_id": "SV-254336r991589_rule",
+     "rule_version": "WN22-CC-000040",
+     "severity": "low",
+     "group_title": "SRG-OS-000480-GPOS-00227",
+     "rule_title": "Windows Server 2022 source routing must be configured to the highest protection level to prevent Internet Protocol (IP) source routing.",
+     "fix_text": "Configure the policy value for Computer Configuration >> Administrative Templates >> MSS (Legacy) >> MSS: (DisableIPSourceRouting) IP source routing protection level (protects against packet spoofing) to \"Enabled\" with \"Highest protection, source routing is completely disabled\" selected. This policy setting requires the installation of the MSS-Legacy custom templates included with the STIG package. \"MSS-Legacy.admx\" and \"MSS-Legacy.adml\" must be copied to the \\Windows\\PolicyDefinitions and \\Windows\\PolicyDefinitions\\en-US directories respectively.",
+     "ccis": [
+      "CCI-000366"
+     ],
+     "status": "open",
+     "overrides": {},
+     "finding_details": "Setting not configured.",
+     "comments": ""
+    },
+    {
+     "group_id": "V-254337",
+     "rule_id": "SV-254337r991589_rule",
+     "rule_version": "WN22-CC-000050",
+     "severity": "low",
+     "group_title": "SRG-OS-000480-GPOS-00227",
+     "rule_title": "Windows Server 2022 must be configured to prevent Internet Control Message Protocol (ICMP) redirects from overriding Open Shortest Path First (OSPF)-generated routes.",
+     "fix_text": "Configure the policy value for Computer Configuration >> Administrative Templates >> MSS (Legacy) >> MSS: (EnableICMPRedirect) Allow ICMP redirects to override OSPF generated routes to \"Disabled\". This policy setting requires the installation of the MSS-Legacy custom templates included with the STIG package. \"MSS-Legacy.admx\" and \"MSS-Legacy.adml\" must be copied to the \\Windows\\PolicyDefinitions and \\Windows\\PolicyDefinitions\\en-US directories respectively.",
+     "ccis": [
+      "CCI-000366"
+     ],
+     "status": "open",
+     "overrides": {},
+     "finding_details": "Setting not configured.",
+     "comments": ""
+    },
+    {
+     "group_id": "V-254338",
+     "rule_id": "SV-254338r958902_rule",
+     "rule_version": "WN22-CC-000060",
+     "severity": "low",
+     "group_title": "SRG-OS-000420-GPOS-00186",
+     "rule_title": "Windows Server 2022 must be configured to ignore NetBIOS name release requests except from WINS servers.",
+     "fix_text": "Configure the policy value for Computer Configuration >> Administrative Templates >> MSS (Legacy) >> MSS: (NoNameReleaseOnDemand) Allow the computer to ignore NetBIOS name release requests except from WINS servers to \"Enabled\". This policy setting requires the installation of the MSS-Legacy custom templates included with the STIG package. \"MSS-Legacy.admx\" and \"MSS-Legacy.adml\" must be copied to the \\Windows\\PolicyDefinitions and \\Windows\\PolicyDefinitions\\en-US directories respectively.",
+     "ccis": [
+      "CCI-002385"
+     ],
+     "status": "open",
+     "overrides": {},
+     "finding_details": "Setting not configured.",
+     "comments": ""
+    }
+   ]
+  }
+ ],
+ "cklb_version": "1.0"
+}

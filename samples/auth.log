@@ -1,0 +1,41 @@
+Dec  3 00:02:11 bastion01 sshd[4104]: Accepted publickey for deploy from 10.20.0.9 port 50522 ssh2: ED25519 SHA256:sample
+Dec  3 02:14:05 bastion01 sshd[4146]: Failed password for backup from 203.0.113.77 port 40000 ssh2
+Dec  3 02:14:11 bastion01 sshd[4153]: Failed password for root from 203.0.113.77 port 40001 ssh2
+Dec  3 02:14:18 bastion01 sshd[4160]: Failed password for backup from 203.0.113.77 port 40002 ssh2
+Dec  3 02:14:33 bastion01 sshd[4164]: Failed password for root from 203.0.113.77 port 40003 ssh2
+Dec  3 02:14:48 bastion01 sshd[4165]: Failed password for backup from 203.0.113.77 port 40004 ssh2
+Dec  3 02:15:02 bastion01 sshd[4169]: Failed password for root from 203.0.113.77 port 40005 ssh2
+Dec  3 02:15:08 bastion01 sshd[4172]: Failed password for backup from 203.0.113.77 port 40006 ssh2
+Dec  3 02:15:15 bastion01 sshd[4180]: Failed password for root from 203.0.113.77 port 40007 ssh2
+Dec  3 02:15:25 bastion01 sshd[4186]: Failed password for backup from 203.0.113.77 port 40008 ssh2
+Dec  3 02:15:32 bastion01 sshd[4187]: Failed password for root from 203.0.113.77 port 40009 ssh2
+Dec  3 02:15:36 bastion01 sshd[4192]: Failed password for backup from 203.0.113.77 port 40010 ssh2
+Dec  3 02:15:48 bastion01 sshd[4201]: Failed password for root from 203.0.113.77 port 40011 ssh2
+Dec  3 02:15:53 bastion01 sshd[4210]: Failed password for backup from 203.0.113.77 port 40012 ssh2
+Dec  3 02:15:57 bastion01 sshd[4211]: Failed password for root from 203.0.113.77 port 40013 ssh2
+Dec  3 02:16:08 bastion01 sshd[4220]: message repeated 5 times: [ Failed password for backup from 203.0.113.77 port 40030 ssh2]
+Dec  3 02:16:48 bastion01 sshd[4226]: Accepted password for backup from 203.0.113.77 port 40051 ssh2
+Dec  3 02:19:48 bastion01 useradd[4232]: new user: name=svc_update, UID=1009, GID=1009, home=/home/svc_update, shell=/bin/bash, from=/dev/pts/1
+Dec  3 02:20:08 bastion01 usermod[4239]: add 'svc_update' to group 'sudo'
+Dec  3 02:20:08 bastion01 usermod[4246]: add 'svc_update' to shadow group 'sudo'
+Dec  3 03:02:11 bastion01 sshd[4108]: Accepted publickey for deploy from 10.20.0.9 port 50522 ssh2: ED25519 SHA256:sample
+Dec  3 06:02:11 bastion01 sshd[4115]: Accepted publickey for deploy from 10.20.0.9 port 50522 ssh2: ED25519 SHA256:sample
+Dec  3 08:57:10 bastion01 sshd[4281]: Failed password for mlee from 10.20.0.52 port 51514 ssh2
+Dec  3 08:57:22 bastion01 sshd[4283]: Accepted password for mlee from 10.20.0.52 port 51516 ssh2
+Dec  3 09:02:11 bastion01 sshd[4124]: Accepted publickey for deploy from 10.20.0.9 port 50522 ssh2: ED25519 SHA256:sample
+Dec  3 11:40:00 bastion01 sshd[4250]: Failed password for invalid user admin from 198.51.100.23 port 51868 ssh2
+Dec  3 11:40:21 bastion01 sshd[4255]: Failed password for invalid user oracle from 198.51.100.23 port 51058 ssh2
+Dec  3 11:40:42 bastion01 sshd[4262]: Failed password for invalid user test from 198.51.100.23 port 51203 ssh2
+Dec  3 11:41:03 bastion01 sshd[4269]: Failed password for invalid user guest from 198.51.100.23 port 51888 ssh2
+Dec  3 11:41:24 bastion01 sshd[4278]: Failed password for invalid user ubuntu from 198.51.100.23 port 51622 ssh2
+Dec  3 11:41:45 bastion01 sshd[4279]: Failed password for invalid user postgres from 198.51.100.23 port 51160 ssh2
+Dec  3 12:02:11 bastion01 sshd[4125]: Accepted publickey for deploy from 10.20.0.9 port 50522 ssh2: ED25519 SHA256:sample
+Dec  3 13:20:00 bastion01 sshd[4286]: Failed password for jcruz from 10.20.0.61 port 52000 ssh2
+Dec  3 14:20:00 bastion01 sshd[4295]: Failed password for jcruz from 10.20.0.61 port 52000 ssh2
+Dec  3 15:02:11 bastion01 sshd[4128]: Accepted publickey for deploy from 10.20.0.9 port 50522 ssh2: ED25519 SHA256:sample
+Dec  3 15:20:00 bastion01 sshd[4304]: Failed password for jcruz from 10.20.0.61 port 52000 ssh2
+Dec  3 16:20:00 bastion01 sshd[4305]: Failed password for jcruz from 10.20.0.61 port 52000 ssh2
+Dec  3 17:20:00 bastion01 sshd[4306]: Failed password for jcruz from 10.20.0.61 port 52000 ssh2
+Dec  3 17:21:00 bastion01 sshd[4313]: Accepted password for jcruz from 10.20.0.61 port 52010 ssh2
+Dec  3 18:02:11 bastion01 sshd[4136]: Accepted publickey for deploy from 10.20.0.9 port 50522 ssh2: ED25519 SHA256:sample
+Dec  3 21:02:11 bastion01 sshd[4137]: Accepted publickey for deploy from 10.20.0.9 port 50522 ssh2: ED25519 SHA256:sample
